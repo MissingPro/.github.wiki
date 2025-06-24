@@ -32,10 +32,10 @@ _Press CTRL+I to activate Italic._
 `Please note that you must always add this symbol in front of the encoded colour and behind the encoded colour to make sure it's valid:` \`  
 
 ***
-[Links are done like this:](https://example.com) `[Link text](URL)`
-# [Any headings you put will have a little link icon. Click on the icon to get a link that redirects to that heading!](https://example.com)
-[Note that links within text will, by default, have an underline...](https://example.com)
-## [...but links in headings won't!](https://example.com)
+[Links are done like this:](https://github.com/MissingPro/.github/wiki/Markdown-Tutorial#heading-3-is-done-like-this--heading-3) `[Link text](URL)`
+# [Any headings you put will have a little link icon. Click on the icon to get a link that redirects to that heading!](https://github.com/MissingPro/.github/wiki/Markdown-Tutorial#any-headings-you-put-will-have-a-little-link-icon-click-on-the-icon-to-get-a-link-that-redirects-to-that-heading)
+[Note that links within text will, by default, have an underline...](https://github.com/MissingPro/.github/wiki/Markdown-Tutorial#any-headings-you-put-will-have-a-little-link-icon-click-on-the-icon-to-get-a-link-that-redirects-to-that-heading)
+## [...but links in headings won't!](https://github.com/MissingPro/.github/wiki/Markdown-Tutorial#but-links-in-headings-wont)
 [Also, a link doesn't JUST have to redirect to somewhere on the internet.](https://example.com)  
 [It can also easily redirect to a file in the repo! Like this: `\profile\README.md`](https://github.com/MissingPro/.github/blob/main/profile/README.md)  
 [You can even theoretically set up those little link icons to anywhere in your page via the a-name system! Like this: `<a name="anchor5">`. Please note that it doesn't work :(](https://github.com/MissingPro/.github/blob/main/profile/README.md)  
